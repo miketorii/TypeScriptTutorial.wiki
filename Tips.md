@@ -11,6 +11,7 @@
 > npm install prettier
 
 After install Prettier, add the .prettierrc which has below.
+``
 {
     "semi": true,
     "trailingComma": "none",
@@ -19,6 +20,7 @@ After install Prettier, add the .prettierrc which has below.
 }
 
 Then write below in scripts of package.json
+``
 "scripts": {
   "prettier-format": "prettier --config .prettierrc './**/*.ts' --write"
 }

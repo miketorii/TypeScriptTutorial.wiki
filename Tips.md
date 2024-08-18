@@ -1,14 +1,14 @@
 ## * Create tsconfig.json
-> \>tsc --init
+> \> tsc --init
 
 ## * Install react
-> npm install react react-dom create-react-app
+> \> npm install react react-dom create-react-app
 
 ## * Install type definition files
-> npm install @types/jquery
+> \> npm install @types/jquery
 
 ## * Install Prettier
-> npm install prettier
+> \> npm install prettier
 
 After install Prettier, add the .prettierrc which has below.
 >{
@@ -25,7 +25,7 @@ Then write below in scripts of package.json
 }
 
 Then execute below.
-> npm run prettier-format
+> \> npm run prettier-format
 
 
 

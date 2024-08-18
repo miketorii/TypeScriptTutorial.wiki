@@ -1,13 +1,13 @@
-# * Create tsconfig.json
+## * Create tsconfig.json
 > tsc --init
 
-# * Install react
+## * Install react
 > npm install react react-dom create-react-app
 
-* Install type definition files
+##* Install type definition files
 > npm install @types/jquery
 
-* Install Prettier
+## * Install Prettier
 > npm install prettier
 
 After install Prettier, add the .prettierrc which has below.

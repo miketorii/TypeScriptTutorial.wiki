@@ -1,7 +1,7 @@
-* Create tsconfig.json
+# * Create tsconfig.json
 > tsc --init
 
-* Install react
+# * Install react
 > npm install react react-dom create-react-app
 
 * Install type definition files

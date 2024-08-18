@@ -11,8 +11,7 @@
 > npm install prettier
 
 After install Prettier, add the .prettierrc which has below.
-``
-{
+>{
     "semi": true,
     "trailingComma": "none",
     "singleQuote": true,

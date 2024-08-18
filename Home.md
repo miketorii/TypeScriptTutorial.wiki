@@ -7,3 +7,5 @@
 * Install type definition files
 > npm install @types/jquery
 
+* Install Prettier
+> npm install prettier

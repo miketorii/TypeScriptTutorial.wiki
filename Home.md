@@ -4,4 +4,6 @@
 * Install react
 > npm install react react-dom create-react-app
 
+* Install type definition files
+> npm install @types/jquery
 
